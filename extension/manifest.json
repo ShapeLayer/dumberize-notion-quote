@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Straight Quotes for Notion",
+  "version": "1.2.0",
+  "description": "Type straight single and double quotes in Notion.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.notion.so/*",
+        "https://notion.so/*",
+        "https://www.notion.com/*",
+        "https://app.notion.com/*",
+        "https://notion.com/*",
+        "https://*.notion.site/*"
+      ],
+      "js": ["straight-quotes.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
